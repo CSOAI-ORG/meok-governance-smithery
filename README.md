@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-governance-smithery -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/meok-governance-smithery.html)
 
 # Meok Governance Smithery
 
@@ -97,8 +96,6 @@ Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographical
 
 → Full catalogue: [councilof.ai/catalogue](https://councilof.ai/catalogue)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
